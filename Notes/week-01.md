@@ -14,4 +14,4 @@ picked one that exists. Learned to read the last lines of an error first.
 **What surprised me:** The model used ~560–930 "thinking" tokens before
 answering, much more than the answer itself (75–580 tokens).
 
-**Next:** Token cost table, testing 5 different kinds of input.
+**Next:** Token cost table, testing 5 different kinds of input. 
