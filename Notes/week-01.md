@@ -41,3 +41,38 @@ Cost for 1 email: $0.0001 → 10,000 emails: about $1.02
 - Free tier data can be used by Google, so no real company data on free tier.
 
 **Next:** Try 5 different types of text (SQL, CSV, tweet...) and compare tokens.
+
+
+## Day 1 (part 2) – Token table and prompt length vs cost
+
+**Experiment 1: 5 text types (token_table.py)**
+| Text | Characters | Input tokens |
+|---|---|---|
+| tweet | 89 | 28 |
+| sql | 102 | 35 |
+| email | 135 | 35 |
+| csv | 87 | 56 |
+| report | 256 | 58 |
+
+Finding: CSV had the fewest characters but used more tokens than the email,
+because numbers and commas split into many small tokens.
+
+**Experiment 2: Same report, 3 prompts (prompt_test.py)**
+| Prompt | Output tokens | Cost for 10k calls |
+|---|---|---|
+| short (under 10 words) | 12 | $0.48 |
+| normal (one sentence) | 38 | $1.12 |
+| long (detail + recommendations) | 1,061 | $26.70 |
+
+Findings:
+- One prompt change made the cost ~55x higher.
+- The long answer added details that were not in my report (SLA, VIP tier,
+  legacy database). That's hallucination.
+- Longer answer is not always a better answer.
+
+**What broke:**
+- I forgot to replace the placeholder prompts, so Gemini guessed what to do.
+- Replaced the whole file by mistake and got "NameError: samples is not defined".
+- Edited notes on the GitHub website, which caused a sync mix-up. Now I only edit in VS Code.
+
+**Python I learned today:** lists, dictionaries, for loops, .items(), .append(), pandas DataFrame, to_csv
