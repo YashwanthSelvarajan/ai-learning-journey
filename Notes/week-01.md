@@ -34,8 +34,6 @@ Cost for 1 email: $0.0001 → 10,000 emails: about $1.02
 
 **What broke:**
 - gemini-3.8-flash gave 503 UNAVAILABLE (high demand). Switched to 3.5-flash-lite.
-- I typed Python code into the terminal by mistake. Learned: code goes in the
-  file, terminal is only for commands.
 
 **What I learned:**
 - A token is a small piece of a word. 1 word ≈ 1.3 tokens.
