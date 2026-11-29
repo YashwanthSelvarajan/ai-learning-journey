@@ -1,0 +1,6 @@
+text,characters,input_tokens,output_tokens,cost_10k_calls
+tweet,89,28,17,0.509
+sql,102,35,28,0.805
+email,135,35,23,0.68
+csv,87,56,17,0.593
+report,256,58,35,1.049
