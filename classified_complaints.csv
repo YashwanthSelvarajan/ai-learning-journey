@@ -1,0 +1,11 @@
+id,complaint,expected,category,cost,match
+1,I was charged twice for my plan this month.,Billing,Billing,3.34e-05,True
+2,My internet stops working every night after 9 PM.,Network,Network,3.3700000000000006e-05,True
+3,The customer care agent hung up on me without solving my issue.,Service,Service,3.43e-05,True
+4,Why is there a roaming charge when I never left the country?,Billing,Billing,3.43e-05,True
+5,No signal inside my apartment for the last three days.,Network,Network,3.3700000000000006e-05,True
+6,I waited 45 minutes on hold and nobody answered.,Service,Service,3.4e-05,True
+7,My bill increased by 20 dollars without any notice.,Billing,Billing,3.4e-05,True
+8,Calls keep dropping when I drive on the highway.,Network,Network,3.34e-05,True
+9,The store gave me the wrong SIM card and now my phone doesn't work.,Service,"Service, Network",4.05e-05,True
+10,I want to know how to change my plan to a cheaper one.,Service,"Service, Billing",3.96e-05,True
