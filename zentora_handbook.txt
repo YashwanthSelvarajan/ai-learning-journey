@@ -1,0 +1,15 @@
+Billing dates: Bills are generated on the 1st of every month and are due by the 15th. Customers can view their bill in the Zentora app or on the website.
+
+Late payment: If a payment is received after the due date, a late fee of $10 is added. If the bill stays unpaid for 30 days, the service may be suspended.
+
+Refunds: Customers can ask for a refund within 14 days of the charge. Refunds are approved by the Billing Manager and credited within 5 business days.
+
+Outage credit: If the internet is down for more than 24 hours, the customer gets a credit of $5 per day of outage. Outages can be reported through the support line or the app.
+
+Plan change: Customers can change their plan once per billing month with no fee. The new plan starts from the next billing cycle.
+
+Support hours: Phone support is open Monday to Friday, 9 AM to 6 PM. Chat support is available every day from 8 AM to 10 PM.
+
+New connection: New customers need a government ID and proof of address. Installation is scheduled within 3 business days after approval.
+
+Cancellation: Customers can cancel with 30 days written notice. Equipment must be returned within 10 days, or a $50 equipment fee applies.
