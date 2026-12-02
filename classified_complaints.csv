@@ -8,4 +8,4 @@ id,complaint,expected,category,cost,match
 7,My bill increased by 20 dollars without any notice.,Billing,Billing,3.4e-05,True
 8,Calls keep dropping when I drive on the highway.,Network,Network,3.34e-05,True
 9,The store gave me the wrong SIM card and now my phone doesn't work.,Service,"Service, Network",4.05e-05,True
-10,I want to know how to change my plan to a cheaper one.,Service,"Service, Billing",3.96e-05,True
+10,I want to know how to change my plan to a cheaper one.,Service,"Billing, Other",3.96e-05,False

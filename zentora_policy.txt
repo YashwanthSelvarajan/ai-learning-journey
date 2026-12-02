@@ -1,0 +1,6 @@
+Zentora Telecom Customer Policy (sample, fake data)
+
+1. Refunds: Customers can ask for a refund within 14 days of the charge. Refunds are approved by the Billing Manager and credited within 5 business days.
+2. Outage credit: If the internet is down for more than 24 hours, the customer gets a credit of $5 per day of outage.
+3. Plan change: Customers can change their plan once per billing month, with no fee.
+4. Support hours: Phone support is open Monday to Friday, 9 AM to 6 PM.
